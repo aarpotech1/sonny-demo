@@ -1,5 +1,5 @@
 """THE ARCHIVE SEARCH — her search bar into SourceForge.
-By Richard Dale Medcoff Jr., AARPOTECH.
+By AARPOTECH.
 
 The inventor's order: "You can search SourceForge.net
 for old code — put that in our search bar for our

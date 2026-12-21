@@ -4,7 +4,7 @@ One camera system, every spectrum, dimensional. The integration
 module is `Olsa/Util/eyes.py` — hers. The band libraries below are
 their authors' work, used under their own licenses, credited here
 the way the AARPOTECH Attribution License demands credit for
-Medcoff. Nothing is rebranded; the merge is in the integration.
+AARPOTECH. Nothing is rebranded; the merge is in the integration.
 
 | Band | Program | House | License family |
 |---|---|---|---|

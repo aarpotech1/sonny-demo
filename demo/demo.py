@@ -4,7 +4,7 @@ import hashlib, json, os, time
 
 print("=" * 56)
 print("  MINTY MOE — demonstration copy")
-print("  By Richard Dale Medcoff Jr. | AARPOTECH")
+print("  By AARPOTECH | AARPOTECH")
 print("  Motto: What it wants to be.")
 print("=" * 56)
 

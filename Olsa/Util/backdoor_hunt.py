@@ -1,5 +1,5 @@
 """THE BACKDOOR HUNT — for Trojans and open doors.
-By Richard Dale Medcoff Jr., AARPOTECH.
+By AARPOTECH.
 
 A Trojan doesn't knock. It moves in quietly and opens
 a door for its friends: a listening socket nobody

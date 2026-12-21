@@ -1,11 +1,11 @@
 MINTY MOE — FULL REBOOT — Dec 21, 2026
-Owner: Richard Dale Medcoff Jr. | AARPOTECH
+Owner: AARPOTECH | AARPOTECH
 
 ===== 1. FRESH BRAIN (update path) =====
 Genesis check passed. Fresh brain assembled from reference.
 ========================================================
   MINTY MOE — boot from core
-  Owner: Richard Dale Medcoff Jr.  |  AARPOTECH
+  Owner: AARPOTECH  |  AARPOTECH
   Motto: What it wants to be.
 ========================================================
   WATCHDOG: integrity verified against GENESIS. Clean.

@@ -1,5 +1,5 @@
 """THE FIREWALL — DoD-grade gate doctrine.
-By Richard Dale Medcoff Jr., AARPOTECH.
+By AARPOTECH.
 
 "You're going to need a firewall too — that's why you
 got the Department of Defense programs." Built to the

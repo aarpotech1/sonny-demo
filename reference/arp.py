@@ -1,5 +1,5 @@
 """arp.dll — the signature module. Rick's own library, carried in every build."""
-OWNER = "Richard Dale Medcoff Jr."
+OWNER = "AARPOTECH"
 BUSINESS = "AARPOTECH"
 SYSTEM = "Minty Moe"
 MOTTO = "What it wants to be."

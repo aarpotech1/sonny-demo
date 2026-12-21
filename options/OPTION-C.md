@@ -1,6 +1,6 @@
 # OPTION C — GYROSCOPIC CORE STABILITY (THE AUTO-BALANCING SYSTEM)
 ### Compiled addition to the Minty Moe build
-**Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH**
+**Minty Moe, by AARPOTECH**
 
 Grouped in Option C by the inventor's order, Dec 21, 2026
 ("That's option C. We ain't hit B yet.").

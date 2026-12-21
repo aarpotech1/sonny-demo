@@ -10,7 +10,7 @@
 #    recognize .. YOLO (Ultralytics) / MediaPipe
 #  Each library stays its authors' work, under its own
 #  license — the same respect the AARPOTECH name clause
-#  demands for Medcoff. What is HERS is the integration:
+#  demands for AARPOTECH. What is HERS is the integration:
 #  one pair of eyes, one receipt book, one set of rules.
 #  Amendment 22: the eyes are LIVE — a continuous stream,
 #  not snapshots. Recording is the add-on (a camera fitted

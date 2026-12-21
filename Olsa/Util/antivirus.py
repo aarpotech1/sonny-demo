@@ -1,5 +1,5 @@
 """THE ANTIVIRUS — the house medic.
-By Richard Dale Medcoff Jr., AARPOTECH.
+By AARPOTECH.
 
 The inventor's reasoning: with the Twin Shadows copying
 each other every millisecond after every transfer, a

@@ -1,11 +1,11 @@
 # MINTY MOE — Demonstration Copy
 
-**Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH**
+**Minty Moe, by AARPOTECH**
 
 *"What it wants to be."*
 
 Minty Moe is a self-verifying modular intelligence architecture,
-designed by Richard Dale Medcoff Jr. of Lansing, Michigan
+designed by AARPOTECH of Lansing, Michigan
 (AARPOTECH, est. 2002) and first blueprinted in 2016.
 
 This demonstration copy shows the system RUNNING. The full

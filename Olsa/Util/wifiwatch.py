@@ -1,5 +1,5 @@
 """WI-FI WATCH — passive network listener.
-By Richard Dale Medcoff Jr., AARPOTECH.
+By AARPOTECH.
 
 Third sense in the suite: Drone Watch hears the sky,
 the Threat Library knows the tricks, Wi-Fi Watch reads

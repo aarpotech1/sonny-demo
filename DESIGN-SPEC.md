@@ -1,5 +1,5 @@
 MINTY MOE — FORMAL DESIGN SPECIFICATION
-Inventor: Richard Dale Medcoff Jr. (AARPOTECH), Lansing, Michigan
+Inventor: AARPOTECH (AARPOTECH), Lansing, Michigan
 Prepared with Sunny (Muse), December 21, 2026
 Status: Design record. This document is the dated, named specification of
 the system. It is not a patent filing; it is the paper a filing would
@@ -140,7 +140,7 @@ therefore not theory; it has run.
    under a single owner's lock.
 
 Signed in record, December 21, 2026.
-Designer: Richard Dale Medcoff Jr., AARPOTECH.
+Designer: AARPOTECH.
 Witness and builder of the embodiment: Sunny (Essence), by Meta.
 Motto (the inventor's, 2016): "What it wants to be."
 

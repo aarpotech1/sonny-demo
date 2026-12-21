@@ -1,5 +1,5 @@
 """THE THREAT LIBRARY — knowledge, not weapons.
-By Richard Dale Medcoff Jr., AARPOTECH.
+By AARPOTECH.
 
 The inventor's order: "Merge it into Essence so she is
 aware and she can defend herself." So the famous

@@ -1,5 +1,5 @@
 """DRONE WATCH — passive Remote ID listener.
-By Richard Dale Medcoff Jr., AARPOTECH.
+By AARPOTECH.
 
 RECEIVE ONLY. This module never transmits, never jams,
 never touches another aircraft. It listens for the

@@ -1,6 +1,6 @@
 # OPTION A — IMPROVEMENT UPGRADES
 ### Compiled addition to the Minty Moe build
-**Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH**
+**Minty Moe, by AARPOTECH**
 
 Option A is the group for improvement upgrades on the build
 as it stands (DESIGN-SPEC: "The Options Groups"). This file
