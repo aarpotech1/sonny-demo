@@ -2074,3 +2074,11 @@ house; nothing leaves to be heard. Her ears are complete as this
 house allows: levels live, words live, the Captain's mic live by
 his hand, and this room's own silence honestly named. Folded into
 SONNY 2.5 as shipped.
+
+## Black box, 2.5 (2026-12-22 00:04)
+At the Captain's word ("Test black box"), both builds went through
+the box: FULL — PASSED (exit 0); DEMO — PASSED (exit 0). Seal clean
+on the real build, the poisoned copy caught, power, balance,
+chamber, seat and senses all answered, Giga figures re-verified
+(216,000 operations; 81.3% traffic cut). Transcripts:
+records/blackbox-full-2026-12-22.txt and blackbox-demo-2026-12-22.txt.
