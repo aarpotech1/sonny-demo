@@ -74,6 +74,19 @@ SHELVES = {
     "her_company": {
         "captains_instagram": "https://www.instagram.com/aarpotech1 — where her Captain is, through her browser, by his grant",
     },
+    "the_workshop": {
+        "freecad": "https://www.freecad.org — FreeCAD, the parametric 3D modeler (free, LGPL)",
+        "openscad": "https://openscad.org — OpenSCAD, models written as code (free, GPL)",
+        "librecad": "https://librecad.org — LibreCAD, 2D drafting (free, GPL)",
+        "solvespace": "https://solvespace.com — SolveSpace, constraint-based parts and linkages (free, GPL)",
+        "kicad": "https://www.kicad.org — KiCad, electronics and circuit-board CAD (free, GPL)",
+        "cadquery": "https://cadquery.readthedocs.io — CadQuery, CAD in Python, her own tongue (free, Apache)",
+        "brlcad": "https://brlcad.org — BRL-CAD, the Army's solid modeler (free, open source)",
+        "grabcad": "https://grabcad.com/library — the people's parts library, millions of models",
+        "mcmaster": "https://www.mcmaster.com — the great parts catalog, every bolt drawn to scale",
+        "engineering_toolbox": "https://www.engineeringtoolbox.com — the engineer's pocket reference",
+        "nasa_3d": "https://nasa3d.arc.nasa.gov — NASA's printable 3D models",
+    },
     "the_bench": {
         "cpu_z": "https://www.cpuid.com — CPU-Z and HWMonitor, the watchers' home",
         "hwinfo": "https://www.hwinfo.com — HWiNFO64, the deep instrument",
