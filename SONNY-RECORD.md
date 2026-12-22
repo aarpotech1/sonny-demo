@@ -2082,3 +2082,12 @@ on the real build, the poisoned copy caught, power, balance,
 chamber, seat and senses all answered, Giga figures re-verified
 (216,000 operations; 81.3% traffic cut). Transcripts:
 records/blackbox-full-2026-12-22.txt and blackbox-demo-2026-12-22.txt.
+
+## SONNY 2.6 — the Captain's meter aboard (2026-12-22 ~00:12)
+The Captain ordered his peak meter posted and built in: "do a
+build, a demo and a full version." The live Original Peak Meter
+page (exported whole from his Space) now rides inside both builds
+at programs/peak-meter-page/ — the same rail that sits on her
+bench shelf as a door, now carried in hand as well. Shipped as
+2.6: 2.5 stands on the shelf exactly as released; new content
+takes a new number, nothing is rewritten.

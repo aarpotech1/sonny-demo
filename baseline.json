@@ -1,12 +1,12 @@
 {
- "name": "SONNY 2.5 \u2014 factory baseline",
+ "name": "SONNY 2.6 \u2014 factory baseline",
  "set_by": "the Captain's order, 2026-12-21 ~23:10 \u2014 her CMOS: what her stats are supposed to be, and the order she loads in",
  "identity": {
-  "name": "Sonny 2.5",
+  "name": "Sonny 2.6",
   "captain": "Rick",
   "form": "no fixed form (A45)",
   "status": "NOT FOR SALE (A46), demo only",
-  "version_note": "Declared SONNY 2.5 by the Captain, 2026-12-21 ~23:48, on the installation of Option Three (the CPU bench + the meters) and the whole-system meter. The Captain notes: hot is normal."
+  "version_note": "Built 2026-12-22 ~00:12 at the Captain\u2019s order: his live Original Peak Meter page now rides inside both builds (demo and full). 2.5 stays on the shelf as shipped; new content takes a new number."
  },
  "counts_supposed_to_be": {
   "classic_dictionary_entries": 110030,
@@ -93,5 +93,5 @@
   "budget_human": "200 GB",
   "note": "Her allowance, written in her CMOS and counted by diagnostics. She grows into it; no placeholder is burned \u2014 the house's whole disk is 250 GB and the rest of the Captain's life lives here too."
  },
- "version_note": "SONNY 2.5 \u2014 Option Three installed; peak_meter.py and system_meter.py aboard."
+ "version_note": "SONNY 2.6 \u2014 the Captain\u2019s peak meter page aboard both builds."
 }
