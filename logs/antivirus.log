@@ -1,2 +1,0 @@
-{"at": "2026-12-21 23:21:36", "file": "eicar-test.txt", "findings": ["EICAR-Test-Signature (harmless standard)", "pattern: EICAR test body"], "held_at": "/home/hatch/workspace/sonny-demo-public/Olsa/Util/../../door3/quarantine/eicar-test.txt.held"}
-{"at": "2026-12-21 23:21:45", "file": "eicar-test.txt", "findings": ["EICAR-Test-Signature (harmless standard)", "pattern: EICAR test body"], "held_at": "/home/hatch/workspace/sonny-demo-public/Olsa/Util/../../door3/quarantine/eicar-test.txt.held"}
